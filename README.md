@@ -4,7 +4,7 @@ Eu tentei
 ## Setup
 Clone o repositório
 ```
-git clone 
+git clone https://github.com/joaodanielmw/comparativo_algoritimos.git
 ```
 
 Inicie o ambiente virtual
